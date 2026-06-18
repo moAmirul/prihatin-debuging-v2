@@ -1,0 +1,4854 @@
+{
+    "sector_code": "V",
+    "classes": [
+        {
+            "id": 77,
+            "name": "Tour Guide",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 74,
+                    "display_name": "kendiri_pelancongan_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 78,
+            "name": "Mountain Guide",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 74,
+                    "display_name": "kendiri_pelancongan_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 79,
+            "name": "Tutor",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 43,
+                    "display_name": "sps_sukan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 53,
+                    "display_name": "sps_sukan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 69,
+                    "display_name": "kendiri_sukan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 70,
+                    "display_name": "kendiri_didik_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 80,
+            "name": "Maintenance",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 81,
+            "name": "Coach",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 43,
+                    "display_name": "sps_sukan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 53,
+                    "display_name": "sps_sukan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 69,
+                    "display_name": "kendiri_sukan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 70,
+                    "display_name": "kendiri_didik_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 82,
+            "name": "Owner of business sole proprietor or partnership",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 83,
+            "name": "Digital Economy Services",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 115,
+            "name": "Uniformed volunteers (People's Volunteer Corps, RELA)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 32,
+                    "display_name": "sps_madani_sukarelawan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 63,
+                    "display_name": "sps_madani_sukarelawan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 116,
+            "name": "Uniformed Volunteers (Police Volunteer Reserve)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 32,
+                    "display_name": "sps_madani_sukarelawan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 63,
+                    "display_name": "sps_madani_sukarelawan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 117,
+            "name": "Uniformed Volunteers (Malaysia  Civil  Defence)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 32,
+                    "display_name": "sps_madani_sukarelawan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 63,
+                    "display_name": "sps_madani_sukarelawan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 118,
+            "name": "Uniformed Volunteers (Malaysian Maritime)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 32,
+                    "display_name": "sps_madani_sukarelawan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 63,
+                    "display_name": "sps_madani_sukarelawan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 119,
+            "name": "Uniformed Volunteers (Malaysian Army)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 32,
+                    "display_name": "sps_madani_sukarelawan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 63,
+                    "display_name": "sps_madani_sukarelawan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 120,
+            "name": "Uniformed Volunteers ( Royal Malaysian Navy)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 32,
+                    "display_name": "sps_madani_sukarelawan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 63,
+                    "display_name": "sps_madani_sukarelawan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 121,
+            "name": "Uniformed Volunteers (Royal Malaysian Air Force)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 32,
+                    "display_name": "sps_madani_sukarelawan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 63,
+                    "display_name": "sps_madani_sukarelawan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 123,
+            "name": "Place of Worship Employees (Imam)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 33,
+                    "display_name": "sps_madani_perkhidmat_rumah_ibadat2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 62,
+                    "display_name": "sps_madani_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 124,
+            "name": "Place of Worship Employees (Merbut)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 33,
+                    "display_name": "sps_madani_perkhidmat_rumah_ibadat2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 62,
+                    "display_name": "sps_madani_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 125,
+            "name": "Place of Worship Employees (Noja)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 33,
+                    "display_name": "sps_madani_perkhidmat_rumah_ibadat2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 62,
+                    "display_name": "sps_madani_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 126,
+            "name": "Place of Worship Employees (Siak)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 33,
+                    "display_name": "sps_madani_perkhidmat_rumah_ibadat2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 62,
+                    "display_name": "sps_madani_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 127,
+            "name": "Place of Worship Employees (Bilal)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 33,
+                    "display_name": "sps_madani_perkhidmat_rumah_ibadat2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 62,
+                    "display_name": "sps_madani_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 128,
+            "name": "Place of Worship Employees  (Ustaz/Ustazah/Guru Takmir)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 33,
+                    "display_name": "sps_madani_perkhidmat_rumah_ibadat2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 62,
+                    "display_name": "sps_madani_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 70,
+                    "display_name": "kendiri_didik_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 129,
+            "name": "Contract For Service (Non Executive)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 34,
+                    "display_name": "sps_madani_cfs2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 130,
+            "name": "Goods Collection Service",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 324,
+            "name": "Taska/Tadika/Religious Teacher",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 70,
+                    "display_name": "kendiri_didik_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 326,
+            "name": "Volunteers",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 329,
+            "name": "Security Officer",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 330,
+            "name": "Internship",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 332,
+            "name": "Nurse/Treatment Assistant/Midwife",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 333,
+            "name": "Community Leader",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 57,
+                    "display_name": "sps_pemimpin_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 61,
+                    "display_name": "sps_madani_penyeliapetugaspemulihankomuniti_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 73,
+                    "display_name": "kendiri_pemimpin_masyarakat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 334,
+            "name": "Uniformed Volunteers (Fire and Rescue Department)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 32,
+                    "display_name": "sps_madani_sukarelawan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 63,
+                    "display_name": "sps_madani_sukarelawan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 335,
+            "name": "Sport",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 43,
+                    "display_name": "sps_sukan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 53,
+                    "display_name": "sps_sukan_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 69,
+                    "display_name": "kendiri_sukan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 336,
+            "name": "Place of Worship Employees (Muslim)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 62,
+                    "display_name": "sps_madani_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 337,
+            "name": "Place of Worship Place (Buddha)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 56,
+                    "display_name": "sps_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 338,
+            "name": "Place of Worship Employees (Hindu)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 56,
+                    "display_name": "sps_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 339,
+            "name": "Place of Worship Employees (Others)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 56,
+                    "display_name": "sps_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 344,
+            "name": "UNIFORMED VOLUNTEERS (KKM VOLUNTEERS)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 32,
+                    "display_name": "sps_madani_sukarelawan2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 64,
+                    "display_name": "kendiri_sukarelawan_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 345,
+            "name": "ORGANISER",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 346,
+            "name": "PART TIMER",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 350,
+            "name": "Place of Worship Place (Christian)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 56,
+                    "display_name": "sps_perkhidmatrumahibadat_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 72,
+                    "display_name": "kendiri_perkhidmat_rumah_ibadat_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 352,
+            "name": "Pekhidmat Rumah Ibadat (Sikh)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        },
+        {
+            "id": 355,
+            "name": "Pekhidmat Rumah Ibadat (Tao)",
+            "schemes": [
+                {
+                    "id": 31,
+                    "display_name": "sps_gig4",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 36,
+                    "display_name": "sps_usahawanita3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 37,
+                    "display_name": "sps_seni3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 38,
+                    "display_name": "sps_jaja3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 39,
+                    "display_name": "sps_lain_upaya3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 40,
+                    "display_name": "sps_asal3",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 44,
+                    "display_name": "sps_didik2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 45,
+                    "display_name": "sps_servis2",
+                    "obs_expired_at": 1735660799
+                },
+                {
+                    "id": 46,
+                    "display_name": "sps_gig_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 47,
+                    "display_name": "sps_usahawanita_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 48,
+                    "display_name": "sps_seni_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 49,
+                    "display_name": "sps_jaja_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 50,
+                    "display_name": "sps_lainupaya_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 51,
+                    "display_name": "sps_asal_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 54,
+                    "display_name": "sps_didik_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 55,
+                    "display_name": "sps_servis_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 58,
+                    "display_name": "sps_lancong_2025",
+                    "obs_expired_at": 1767196799
+                },
+                {
+                    "id": 66,
+                    "display_name": "kendiri_lain_upaya_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 67,
+                    "display_name": "kendiri_asal_2026",
+                    "obs_expired_at": 1798732799
+                },
+                {
+                    "id": 71,
+                    "display_name": "kendiri_servis_2026",
+                    "obs_expired_at": 1798732799
+                }
+            ]
+        }
+    ],
+    "required_documents": [
+        {
+            "id": 46,
+            "name": "Identification Card",
+            "field_name": "kad_pengenalan",
+            "is_required": true
+        },
+        {
+            "id": 47,
+            "name": "Certificate / License From Related Agency / SSM / Application Profile",
+            "field_name": "sijil_lesen_dari_agensi_berkaitan_ssm_profil_aplikasi",
+            "is_required": true
+        },
+        {
+            "id": 48,
+            "name": "Other Document",
+            "field_name": "other_document",
+            "is_required": false
+        }
+    ],
+    "plans": [
+        {
+            "id": 1,
+            "contribution_plan": "157.20",
+            "months": [
+                {
+                    "month": 1,
+                    "amount": "13.10"
+                },
+                {
+                    "month": 2,
+                    "amount": "26.20"
+                },
+                {
+                    "month": 3,
+                    "amount": "39.30"
+                },
+                {
+                    "month": 4,
+                    "amount": "52.40"
+                },
+                {
+                    "month": 5,
+                    "amount": "65.50"
+                },
+                {
+                    "month": 6,
+                    "amount": "78.60"
+                },
+                {
+                    "month": 7,
+                    "amount": "91.70"
+                },
+                {
+                    "month": 8,
+                    "amount": "104.80"
+                },
+                {
+                    "month": 9,
+                    "amount": "117.90"
+                },
+                {
+                    "month": 10,
+                    "amount": "131.00"
+                },
+                {
+                    "month": 11,
+                    "amount": "144.10"
+                },
+                {
+                    "month": 12,
+                    "amount": "157.20"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "contribution_plan": "232.80",
+            "months": [
+                {
+                    "month": 1,
+                    "amount": "19.40"
+                },
+                {
+                    "month": 2,
+                    "amount": "38.80"
+                },
+                {
+                    "month": 3,
+                    "amount": "58.20"
+                },
+                {
+                    "month": 4,
+                    "amount": "77.60"
+                },
+                {
+                    "month": 5,
+                    "amount": "97.00"
+                },
+                {
+                    "month": 6,
+                    "amount": "116.40"
+                },
+                {
+                    "month": 7,
+                    "amount": "135.80"
+                },
+                {
+                    "month": 8,
+                    "amount": "155.20"
+                },
+                {
+                    "month": 9,
+                    "amount": "174.60"
+                },
+                {
+                    "month": 10,
+                    "amount": "194.00"
+                },
+                {
+                    "month": 11,
+                    "amount": "213.40"
+                },
+                {
+                    "month": 12,
+                    "amount": "232.80"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "contribution_plan": "442.80",
+            "months": [
+                {
+                    "month": 1,
+                    "amount": "36.90"
+                },
+                {
+                    "month": 2,
+                    "amount": "73.80"
+                },
+                {
+                    "month": 3,
+                    "amount": "110.70"
+                },
+                {
+                    "month": 4,
+                    "amount": "147.60"
+                },
+                {
+                    "month": 5,
+                    "amount": "184.50"
+                },
+                {
+                    "month": 6,
+                    "amount": "221.40"
+                },
+                {
+                    "month": 7,
+                    "amount": "258.30"
+                },
+                {
+                    "month": 8,
+                    "amount": "295.20"
+                },
+                {
+                    "month": 9,
+                    "amount": "332.10"
+                },
+                {
+                    "month": 10,
+                    "amount": "369.00"
+                },
+                {
+                    "month": 11,
+                    "amount": "405.90"
+                },
+                {
+                    "month": 12,
+                    "amount": "442.80"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "contribution_plan": "592.80",
+            "months": [
+                {
+                    "month": 1,
+                    "amount": "49.40"
+                },
+                {
+                    "month": 2,
+                    "amount": "98.80"
+                },
+                {
+                    "month": 3,
+                    "amount": "148.20"
+                },
+                {
+                    "month": 4,
+                    "amount": "197.60"
+                },
+                {
+                    "month": 5,
+                    "amount": "247.00"
+                },
+                {
+                    "month": 6,
+                    "amount": "296.40"
+                },
+                {
+                    "month": 7,
+                    "amount": "345.80"
+                },
+                {
+                    "month": 8,
+                    "amount": "395.20"
+                },
+                {
+                    "month": 9,
+                    "amount": "444.60"
+                },
+                {
+                    "month": 10,
+                    "amount": "494.00"
+                },
+                {
+                    "month": 11,
+                    "amount": "543.40"
+                },
+                {
+                    "month": 12,
+                    "amount": "592.80"
+                }
+            ]
+        }
+    ],
+    "can_change_plan": false
+}
