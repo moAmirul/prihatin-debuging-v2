@@ -1,0 +1,26 @@
+[
+    {
+        "status": "Active",
+        "status_id": 2,
+        "name": "SUPPORT SERVICES",
+        "id": 16,
+        "started_at": 1757001600,
+        "expired_at": 1783180799,
+        "class": "Owner of business sole proprietor or partnership",
+        "payment_status_id": 2,
+        "payment_status": "Paid",
+        "contribution_id": 3052044,
+        "contribution_updated_at": 1757002061,
+        "scheme_name": "Normal Contribution",
+        "scheme_id": 0,
+        "class_id": 82,
+        "spp_id": 139,
+        "partner_ids": [
+            139
+        ],
+        "partner_names": "Bekerja Sendiri",
+        "source_type": "Prihatin Apps",
+        "is_bulk": false,
+        "is_renewable": true
+    }
+]
